@@ -248,7 +248,21 @@ function setLanguage(lang) {
 
   if (tagline) tagline.textContent = t.tagline;
   if (vision) vision.textContent = t.vision;
+const intro = {
+  nl: "Sranangcurrency (SRA) is een digitale token op Solana met Surinaamse roots en een wereldwijde visie.",
+  en: "Sranangcurrency (SRA) is a Solana-based digital token with roots in Suriname and a worldwide vision.",
+  srn: "Sranangcurrency (SRA) na wan digital token na Solana, nanga rutu na Sranan."
+};
 
+const introText = document.querySelector("#vision > p");
+if (introText) introText.textContent = intro[lang];
+
+const visionTitle = document.querySelector("#vision .panel h2");
+if (visionTitle) visionTitle.textContent = {
+  nl: "Onze visie",
+  en: "Our Vision",
+  srn: "Wi fisi"
+}[lang];
  const menuLinks = {
   nl: ["Onze visie", "Onze superheld", "Onze doelen", "Whitepaper", "Roadmap 2026–2027", "SRA Wallet", "Productupdates"],
   en: ["Our Vision", "Our Superhero", "Our Goals", "Whitepaper", "Roadmap 2026–2027", "SRA Wallet", "Product Updates"],
